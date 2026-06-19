@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta Comercial - Limpa Mais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2b59ff;
+            --primary-dark: #1e40af;
+            --secondary: #2d2b52;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-body: #f9fafb;
+            --bg-card: #ffffff;
+            --bg-accent: #f5f7ff;
+            --border: #e5e7eb;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 60px;
+            box-shadow: var(--shadow);
+            border-radius: 4px;
+        }
+
+        /* Header Style */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 60px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 30px;
+        }
+
+        .logo-container img {
+            max-width: 200px;
+            height: auto;
+        }
+
+        .company-info {
+            text-align: right;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .company-info strong {
+            display: block;
+            font-size: 1.1rem;
+            color: var(--secondary);
+            margin-bottom: 4px;
+        }
+
+        /* Titles */
+        .proposal-meta {
+            margin-bottom: 40px;
+        }
+
+        .subtitle-caps {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            color: var(--secondary);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .intro-text {
+            color: var(--text-muted);
+            font-size: 1rem;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        /* Features Columns */
+        .features-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .feature-column {
+            background: var(--bg-accent);
+            padding: 30px;
+            border-radius: var(--radius);
+            border-left: 4px solid var(--primary);
+        }
+
+        .column-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .column-header h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.1rem;
+            color: var(--secondary);
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .check-item {
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+            font-size: 0.9rem;
+        }
+
+        .check-icon {
+            width: 18px;
+            height: 18px;
+            color: var(--primary);
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        .check-item strong {
+            display: block;
+            color: var(--secondary);
+            margin-bottom: 2px;
+        }
+
+        /* Generic Feature List (Section 02) */
+        .feature-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .simple-item {
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+
+        /* Pricing Table */
+        .table-container {
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid var(--border);
+            -webkit-overflow-scrolling: touch;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead th {
+            background: #111827;
+            color: #ffffff;
+            text-align: left;
+            padding: 15px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        tbody td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.95rem;
+        }
+
+        .price-val {
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* Approval Button */
+        .cta-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--primary);
+            color: #ffffff;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+
+        .cta-button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(99, 102, 241, 0.3);
+        }
+
+        /* Footer */
+        .footer-meta {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 25px;
+                margin-bottom: 40px;
+            }
+
+            .logo-container img {
+                max-width: 160px;
+            }
+
+            .company-info {
+                text-align: center;
+            }
+
+            .features-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-column {
+                padding: 20px;
+            }
+
+            table {
+                min-width: 500px;
+            }
+
+            .footer-meta {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <img src="../images/New-Logo-Minus.webp" alt="Chetelba WebDev">
+            </div>
+            <div class="company-info">
+                <strong>Chetelba WebDev</strong>
+                <p>Silvestre Rangel</p>
+                <p>CNPJ: 54.664.485/0001-47</p>
+                <p>11 de maio de 2026</p>
+            </div>
+        </header>
+
+        <div class="proposal-meta">
+            <p class="subtitle-caps">Projeto de Desenvolvimento Web</p>
+            <h1>Landing Page de Alta Performance para Limpa Mais</h1>
+            <div class="intro-text">
+                Prezado <strong>Jorge Ferreira da Trindade</strong>,<br><br>
+                Apresentamos a proposta técnica e comercial para a criação da vitrine digital da <strong>Limpa
+                    Mais</strong>. Nosso foco é superar as limitações de modelos genéricos e construir uma
+                infraestrutura dedicada que destaque seus produtos e facilite o contato direto com seus clientes em
+                Uauá-BA.
+            </div>
+        </div>
+
+        <section>
+            <h2 class="section-title">01. Arquitetura e Funcionalidades do Projeto</h2>
+            <div class="features-layout">
+                <!-- Coluna 1 -->
+                <div class="feature-column">
+                    <div class="column-header">
+                        <span>🚀</span>
+                        <h3>Experiência do Cliente</h3>
+                    </div>
+                    <ul class="checklist">
+                        <li class="check-item">
+                            <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <div>
+                                <strong>Landing Page Premium</strong>
+                                Design moderno e limpo, focado em transmitir credibilidade e higiene.
+                            </div>
+                        </li>
+                        <li class="check-item">
+                            <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <div>
+                                <strong>Catálogo Visual</strong>
+                                Exibição profissional dos produtos e fotos da loja física.
+                            </div>
+                        </li>
+                        <li class="check-item">
+                            <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <div>
+                                <strong>Botão WhatsApp</strong>
+                                Canal direto para pedidos e orçamentos em um clique.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 2 -->
+                <div class="feature-column">
+                    <div class="column-header">
+                        <span>⚙️</span>
+                        <h3>Estrutura Técnica</h3>
+                    </div>
+                    <ul class="checklist">
+                        <li class="check-item">
+                            <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <div>
+                                <strong>Design Responsivo</strong>
+                                Funcionamento perfeito em celulares, tablets e computadores.
+                            </div>
+                        </li>
+                        <li class="check-item">
+                            <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <div>
+                                <strong>Localização Google</strong>
+                                Mapa interativo para atrair clientes para a loja física.
+                            </div>
+                        </li>
+                        <li class="check-item">
+                            <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <div>
+                                <strong>Painel Administrativo</strong>
+                                Área exclusiva para você gerenciar seus produtos com facilidade.
+                            </div>
+                        </li>
+                        <li class="check-item">
+                            <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <div>
+                                <strong>Otimização SEO Local</strong>
+                                Configuração para ser encontrado nas buscas de Uauá e região.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">02. Integração e Presença Digital</h2>
+            <div class="feature-list">
+                <div class="simple-item">
+                    <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <div>
+                        <strong>Redes Sociais:</strong> Integração com o Instagram para exibição de novidades e
+                        novidades da loja.
+                    </div>
+                </div>
+                <div class="simple-item">
+                    <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <div>
+                        <strong>Segurança SSL:</strong> Site seguro com cadeado e criptografia de dados.
+                    </div>
+                </div>
+                <div class="simple-item">
+                    <svg class="check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <div>
+                        <strong>Cadastro & Treinamento:</strong> Cadastraremos os primeiros 5 produtos e daremos
+                        treinamento completo para sua equipe realizar novos cadastros.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">03. Prazos e Manutenção</h2>
+            <div class="intro-text">
+                <strong>Prazo de Entrega:</strong> O projeto será entregue em até <strong>30 dias corridos</strong> após
+                a assinatura do contrato.<br><br>
+                <strong>Garantia e Suporte:</strong> O projeto inclui <strong>1 (um) ano de suporte técnico</strong>
+                gratuito, cobrindo correção de bugs e ajustes leves para garantir o funcionamento contínuo.
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">04. Investimento e Condições de Pagamento</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Modalidade</th>
+                            <th>Valor</th>
+                            <th>Condições de Pagamento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Acordado (PIX 2x)</td>
+                            <td class="price-val">R$ 500,00</td>
+                            <td>R$ 250,00 no ato e R$ 250,00 na entrega do site.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: var(--text-muted); text-align: center;">
+                <strong>Chave PIX:</strong> pix@chetelba.com
+            </p>
+        </section>
+
+        <div class="cta-container">
+            <a href="https://wa.me/5574999804976?text=Adorei%20a%20proposta%2C%20vamos%20fechar%20neg%C3%B3cio%21"
+                class="cta-button" target="_blank">Aprovar Proposta Agora</a>
+        </div>
+
+        <div class="footer-meta">
+            <div><strong>Validade desta proposta:</strong> 5 dias (até 16/05/2026)</div>
+            <div>Chetelba WebDev © 2026</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

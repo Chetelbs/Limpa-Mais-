@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contrato de Prestação de Serviços - Limpa Mais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2b59ff;
+            --primary-dark: #1e40af;
+            --secondary: #2d2b52;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-body: #f9fafb;
+            --bg-card: #ffffff;
+            --bg-accent: #f5f7ff;
+            --border: #e5e7eb;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 60px;
+            box-shadow: var(--shadow);
+            border-radius: 4px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 60px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 30px;
+        }
+
+        .logo-container img {
+            max-width: 200px;
+            height: auto;
+        }
+
+        .contract-info {
+            text-align: right;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .contract-info strong {
+            display: block;
+            font-size: 1.1rem;
+            color: var(--secondary);
+            margin-bottom: 4px;
+        }
+
+        .subtitle-caps {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            color: var(--secondary);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 40px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            text-transform: uppercase;
+        }
+
+        .clause-title {
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .clause-content {
+            font-size: 0.95rem;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .parties-box {
+            background: var(--bg-accent);
+            padding: 25px;
+            border-radius: var(--radius);
+            margin-bottom: 40px;
+            font-size: 0.9rem;
+        }
+
+        .party {
+            margin-bottom: 15px;
+        }
+
+        .party:last-child {
+            margin-bottom: 0;
+        }
+
+        .party strong {
+            color: var(--secondary);
+            display: block;
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+
+        /* Signature Section */
+        .signatures {
+            margin-top: 80px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .signature-block {
+            text-align: center;
+        }
+
+        .sig-line {
+            border-top: 1px solid var(--text-main);
+            margin-bottom: 10px;
+            padding-top: 10px;
+        }
+
+        .sig-name {
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .sig-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 768px) {
+            .signatures {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .container {
+                padding: 40px 20px;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 20px;
+            }
+
+            .contract-info {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <img src="../images/New-Logo-Minus.webp" alt="Chetelba WebDev">
+            </div>
+            <div class="contract-info">
+                <strong>INSTRUMENTO PARTICULAR DE CONTRATO</strong>
+                <p>Prestação de Serviços de Desenvolvimento Web</p>
+                <p>Uauá-BA, 11 de maio de 2026</p>
+            </div>
+        </header>
+
+        <p class="subtitle-caps">Documento Contratual</p>
+        <h1>Contrato de Desenvolvimento de Landing Page</h1>
+
+        <div class="parties-box">
+            <div class="party">
+                <strong>CONTRATADA:</strong>
+                CHETELBA WEBDEV, devidamente inscrita no CNPJ sob o nº 54.664.485/0001-47, representada por Silvestre
+                Rangel de Araújo Gonçalves.
+            </div>
+            <div class="party">
+                <strong>CONTRATANTE:</strong>
+                LIMPA MAIS, devidamente inscrita no CNPJ sob o nº 04.997.682/0002-90, de propriedade de Jorge Ferreira
+                da Trindade, situada em Uauá-BA.
+            </div>
+        </div>
+
+        <section>
+            <h2 class="section-title">Cláusula 1ª - Do Objeto</h2>
+            <div class="clause-content">
+                O presente contrato tem como objeto a prestação de serviços de desenvolvimento de uma <strong>Landing
+                    Page de Alta Performance</strong> para a CONTRATANTE, contemplando as seguintes funcionalidades:
+                <br><br>
+                • Design Premium Responsivo (Mobile-First);<br>
+                • Catálogo Visual de Produtos e Galeria de Fotos;<br>
+                • Painel Administrativo para Gerenciamento Independente de Produtos;<br>
+                • Botão de WhatsApp flutuante e Integração com Instagram;<br>
+                • Cadastro inicial de 05 (cinco) produtos pela CONTRATADA;<br>
+                • Treinamento da equipe da CONTRATANTE para novos cadastros;<br>
+                • Configuração de SEO Local e Integração com Google Maps.
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Cláusula 2ª - Das Obrigações</h2>
+            <div class="clause-content">
+                <strong>2.1. Da CONTRATADA:</strong> Desenvolver o projeto conforme as especificações técnicas, cumprir
+                os prazos estabelecidos e fornecer suporte técnico pelo período de 01 (um) ano após o lançamento.<br>
+                <strong>2.2. Da CONTRATANTE:</strong> Fornecer as informações, textos e imagens necessários para o
+                projeto, além de arcar com os custos anuais de domínio e hospedagem do site.
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Cláusula 3ª - Do Prazo</h2>
+            <div class="clause-content">
+                A CONTRATADA compromete-se a entregar o projeto finalizado em até <strong>30 (trinta) dias
+                    corridos</strong>, contados a partir da data de assinatura deste contrato e do recebimento de todo o
+                material necessário.
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Cláusula 4ª - Do Investimento e Condições</h2>
+            <div class="clause-content">
+                Pela execução dos serviços, a CONTRATANTE pagará à CONTRATADA o valor total de <strong>R$ 500,00
+                    (quinhentos reais) no PIX</strong>, dividido em 02 (duas) parcelas de <strong>R$ 250,00 (duzentos e
+                    cinquenta reais)</strong>, sendo a primeira no ato da assinatura deste contrato e a segunda na
+                entrega final do website.
+                <br><br>
+                <strong>Chave PIX para Pagamento:</strong> pix@chetelba.com
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Cláusula 5ª - Da Garantia</h2>
+            <div class="clause-content">
+                O projeto goza de <strong>Garantia e Suporte Técnico por 12 (doze) meses</strong>, cobrindo correções de
+                eventuais falhas técnicas e suporte para dúvidas operacionais do painel administrativo.
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Cláusula 6ª - Do Foro</h2>
+            <div class="clause-content">
+                As partes elegem o foro da Comarca de Uauá-BA para dirimir quaisquer dúvidas ou controvérsias oriundas
+                deste instrumento.
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Cláusula 7ª - Das Assinaturas Digitais</h2>
+            <div class="clause-content">
+                As partes acordam que a assinatura deste instrumento será realizada de forma eletrônica através do
+                portal ou aplicativo <strong>Gov.br (Meu Gov)</strong>, possuindo plena validade jurídica nacional nos
+                termos da legislação vigente.
+            </div>
+        </section>
+
+        <div class="signatures">
+            <div class="signature-block">
+                <div class="sig-line"></div>
+                <div class="sig-name">CHETELBA WEBDEV</div>
+                <div class="sig-label">Silvestre Rangel de Araújo Gonçalves</div>
+            </div>
+            <div class="signature-block">
+                <div class="sig-line"></div>
+                <div class="sig-name">LIMPA MAIS</div>
+                <div class="sig-label">Jorge Ferreira da Trindade</div>
+            </div>
+        </div>
+
+        <div style="margin-top: 60px; text-align: center; font-size: 0.8rem; color: var(--text-muted);">
+            Chetelba WebDev © 2026 - Tecnologia e Design para o seu Negócio
+        </div>
+    </div>
+
+</body>
+
+</html>

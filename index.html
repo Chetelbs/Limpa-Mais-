@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limpa Mais — Produtos de Limpeza em Uauá-BA</title>
+  <meta name="description"
+    content="Produtos de limpeza com as melhores marcas em Uauá-BA. Atendimento rápido, preço justo e entrega local. Fale pelo WhatsApp!">
+  <meta name="keywords"
+    content="produtos de limpeza, Uauá, Bahia, loja de limpeza, higiene, conservação, Limpa Mais, atacado, varejo">
+  <meta property="og:title" content="Limpa Mais — Produtos de Limpeza em Uauá-BA">
+  <meta property="og:description" content="Sua loja de confiança para produtos de limpeza em Uauá-BA.">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Limpa Mais",
+    "description": "Sua loja de confiança para produtos de limpeza em Uauá-BA. Atendimento rápido, preço justo e entrega local.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Uauá",
+      "addressRegion": "BA",
+      "addressCountry": "BR"
+    },
+    "telephone": "+5574999804976",
+    "url": "https://www.google.com/maps/search/?api=1&query=Limpa+Mais+Uauá+Bahia+Pedro+Ribeiro+1168"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <noscript>
+    <div
+      style="background-color: #f8d7da; color: #721c24; text-align: center; padding: 12px; font-family: sans-serif; position: relative; z-index: 9999;">
+      Para ter a melhor experiência e ver todos os nossos produtos, por favor, ative o JavaScript no seu navegador.
+    </div>
+  </noscript>
+  <!-- WATER CAUSTICS EFFECT (Inspirado na imagem solicitada) -->
+  <div class="caustics-container">
+    <div class="caustic-layer"></div>
+    <div class="caustic-layer"></div>
+  </div>
+
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="logo-container" aria-label="Voltar ao início">
+        <svg class="logo-icon-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <mask id="logoMask">
+            <rect width="100" height="100" rx="12" fill="white" />
+          </mask>
+          <g mask="url(#logoMask)">
+            <!-- Background ripples -->
+            <g class="waves">
+              <path class="wave-line" d="M10,-20 Q20,10 10,40 Q0,70 10,100 Q20,130 10,160" stroke="white"
+                stroke-width="4" fill="none" opacity="0.9" />
+              <path class="wave-line" d="M30,-20 Q40,10 30,40 Q20,70 30,100 Q40,130 30,160" stroke="white"
+                stroke-width="4" fill="none" opacity="0.7" />
+              <path class="wave-line" d="M50,-20 Q60,10 50,40 Q40,70 50,100 Q60,130 50,160" stroke="white"
+                stroke-width="4" fill="none" opacity="0.5" />
+              <path class="wave-line" d="M70,-20 Q80,10 70,40 Q60,70 70,100 Q80,130 70,160" stroke="white"
+                stroke-width="4" fill="none" opacity="0.3" />
+              <path class="wave-line" d="M90,-20 Q100,10 90,40 Q80,70 90,100 Q100,130 90,160" stroke="white"
+                stroke-width="4" fill="none" opacity="0.2" />
+            </g>
+          </g>
+          <style>
+            .wave-line {
+              animation: waveRipple 4s infinite ease-in-out;
+              transform-origin: center;
+            }
+
+            .wave-line:nth-child(2) {
+              animation-delay: -0.8s;
+            }
+
+            .wave-line:nth-child(3) {
+              animation-delay: -1.6s;
+            }
+
+            .wave-line:nth-child(4) {
+              animation-delay: -2.4s;
+            }
+
+            .wave-line:nth-child(5) {
+              animation-delay: -3.2s;
+            }
+
+            @keyframes waveRipple {
+
+              0%,
+              100% {
+                transform: translateX(0) scaleY(1);
+              }
+
+              50% {
+                transform: translateX(10px) scaleY(1.05);
+              }
+            }
+          </style>
+        </svg>
+        <div class="logo-text-group">
+          <span class="logo-text-main">Limpa Mais</span>
+          <span class="logo-text-slogan">Mais limpeza, mais barato</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=Limpa+Mais+Uauá+Bahia+Pedro+Ribeiro+1168"
+            target="_blank">Localização</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <!-- Animated Premium Background -->
+    <div class="hero-bg-premium">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-particles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span>
+      </div>
+    </div>
+    <div class="hero-inner">
+      <!-- LEFT: Content -->
+      <div class="hero-content">
+        <div class="hero-badge-premium">
+          <span class="badge-pulse"></span>
+          Excelência em Higiene Profissional
+        </div>
+        <h1 class="hero-title">
+          A Referência em Limpeza de<br>
+          <span class="hero-gradient-text">Alto Padrão</span><br>
+        </h1>
+        <p class="hero-description">Soluções inteligentes para ambientes impecáveis. Elevamos o nível da higienização na
+          sua casa e empresa com <strong>máxima performance</strong> e <strong>economia inteligente</strong>.</p>
+        <div class="hero-ctas">
+          <a href="#produtos" class="btn-hero-primary">
+            Explorar Linha Premium
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="https://wa.me/5574999804976?text=Olá!%20Vim%20pelo%20site%20e%20quero%20um%20orçamento."
+            target="_blank" class="btn-hero-whatsapp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+              <path
+                d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.508 5.823L0 24l6.335-1.482A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.794 9.794 0 01-4.988-1.362l-.358-.212-3.758.879.937-3.658-.234-.376A9.78 9.78 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z" />
+            </svg>
+            Falar com Especialista
+          </a>
+        </div>
+        <div class="hero-stats-premium">
+          <div class="hero-stat"><strong>500+</strong><span>Soluções</span></div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat"><strong>5★</strong><span>Satisfação</span></div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat"><strong>Uauá-BA</strong><span>Operação Local</span></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Visual -->
+      <div class="hero-visual">
+        <div class="hero-img-wrapper">
+          <div class="hero-img-glow"></div>
+          <img src="images/hero.jpg" alt="Fachada da loja Limpa Mais Uauá">
+          <div class="hero-fc hero-fc-1">
+            <div class="hero-fc-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M20 13c0 5-3.5 7.5-7.66 9.7a1 1 0 0 1-.68 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 .76-.97l8-2a1 1 0 0 1 .48 0l8 2A1 1 0 0 1 20 6z" />
+                <polyline points="9 11 11 13 15 9" />
+              </svg>
+            </div>
+            <span>Padrão de Excelência</span>
+          </div>
+          <div class="hero-fc hero-fc-2">
+            <div class="hero-fc-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 18H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h8" />
+                <path
+                  d="M19 16h2a1 1 0 0 0 1-1v-4a1 1 0 0 0-.25-.66l-2.61-3A1 1 0 0 0 18.39 7H14v9a2 2 0 0 0 2 2M14 13h8M14 9h6" />
+                <circle cx="7.5" cy="18.5" r="2.5" />
+                <circle cx="17.5" cy="18.5" r="2.5" />
+              </svg>
+            </div>
+            <span>Entrega Expressa</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PRODUCT MARQUEE -->
+    <div class="hero-marquee">
+      <div class="marquee-track">
+        <!-- Set 1 -->
+        <div class="marquee-item brand-logo"><img src="images/logo-omo.webp" alt="OMO" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-uau.png" alt="UAU" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-ype.png" alt="Ypê" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-downy.png" alt="Downy" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-azulim.png" alt="Azulim" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-assolan.png" alt="Assolan" loading="lazy"></div>
+        <!-- Set 2 -->
+        <div class="marquee-item brand-logo"><img src="images/logo-omo.webp" alt="OMO" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-uau.png" alt="UAU" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-ype.png" alt="Ypê" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-downy.png" alt="Downy" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-azulim.png" alt="Azulim" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-assolan.png" alt="Assolan" loading="lazy"></div>
+        <!-- Set 3 -->
+        <div class="marquee-item brand-logo"><img src="images/logo-omo.webp" alt="OMO" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-uau.png" alt="UAU" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-ype.png" alt="Ypê" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-downy.png" alt="Downy" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-azulim.png" alt="Azulim" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-assolan.png" alt="Assolan" loading="lazy"></div>
+        <!-- Set 4 -->
+        <div class="marquee-item brand-logo"><img src="images/logo-omo.webp" alt="OMO" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-uau.png" alt="UAU" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-ype.png" alt="Ypê" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-downy.png" alt="Downy" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-azulim.png" alt="Azulim" loading="lazy"></div>
+        <div class="marquee-item brand-logo"><img src="images/logo-assolan.png" alt="Assolan" loading="lazy"></div>
+      </div>
+    </div>
+
+    <!-- Wave Hero -> Sobre -->
+    <div class="waves-divider bottom">
+      <svg viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto" xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <linearGradient id="wave-grad-white" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#fff;stop-opacity:0.3" />
+            <stop offset="100%" style="stop-color:#fff;stop-opacity:1" />
+          </linearGradient>
+          <path id="hero-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#hero-wave" x="48" y="0" fill="rgba(255,255,255,0.4)" />
+          <use xlink:href="#hero-wave" x="48" y="3" fill="rgba(255,255,255,0.2)" />
+          <use xlink:href="#hero-wave" x="48" y="5" fill="rgba(255,255,255,0.1)" />
+          <use xlink:href="#hero-wave" x="48" y="7" fill="url(#wave-grad-white)" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-img">
+        <img src="images/IMAGEM 2.jpg" alt="Loja Limpa Mais Uauá" loading="lazy">
+        <div class="sobre-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          Uauá-BA
+        </div>
+      </div>
+      <div class="sobre-text">
+        <p class="label">Sobre a Marca</p>
+        <h2>Elevando o Padrão de <span class="highlight">Higiene e Conservação</span></h2>
+        <p>Somos especialistas em soluções de alta performance para limpeza e sanitização. Fornecemos para residências e
+          negócios em Uauá um portfólio rigorosamente selecionado das melhores marcas globais e nacionais.</p>
+        <p>Nossa filosofia une <strong>tecnologia em formulações</strong>, <strong>eficiência de custo</strong> e um
+          <strong>atendimento consultivo exclusivo</strong>. Não vendemos apenas produtos; entregamos ambientes mais
+          seguros, saudáveis e acolhedores.
+        </p>
+        <a href="https://wa.me/5574999804976" target="_blank" class="btn btn-primary">Falar com um Especialista</a>
+      </div>
+    </div>
+    <!-- Wave Sobre -> Produtos -->
+    <div class="waves-divider bottom">
+      <svg viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto" xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <linearGradient id="wave-grad-produtos-top" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:var(--primary);stop-opacity:0.4" />
+            <stop offset="100%" style="stop-color:var(--primary);stop-opacity:1" />
+          </linearGradient>
+          <path id="sobre-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#sobre-wave" x="48" y="0" fill="rgba(43, 89, 255, 0.4)" />
+          <use xlink:href="#sobre-wave" x="48" y="3" fill="rgba(43, 89, 255, 0.2)" />
+          <use xlink:href="#sobre-wave" x="48" y="5" fill="rgba(43, 89, 255, 0.1)" />
+          <use xlink:href="#sobre-wave" x="48" y="7" fill="rgba(43, 89, 255, 1)" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="produtos" id="produtos">
+    <div class="container-full">
+      <div class="section-header">
+        <p class="label">Linha de Produtos</p>
+        <h2>Performance Absoluta para <span class="highlight">Cada Superfície</span></h2>
+        <p class="section-sub">Fórmulas avançadas e marcas líderes para resultados imediatos e duradouros.</p>
+      </div>
+      <div class="produtos-grid">
+
+        <div class="produto-card reveal" data-category="LIMPEZA AVANÇADA" data-title="Tratamento de Pisos e Superfícies"
+          data-brand-catalog='[{"brand":"UAU (Ingleza)","products":["Limpadores Multiuso (clássicos, cloro, elimina odores)","Limpa Pisos (porcelanato, cerâmica, laminados)"]},{"brand":"Scheer / Ramar","products":["Removedores de ceras","Ceras autobrilhantes","Limpeza Pesada Automotiva (Carnaúba)"]}]'
+          data-image="https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?w=800&q=80">
+          <div class="produto-img lazy-bg"
+            data-bg="https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?w=400&q=80">
+          </div>
+          <div class="produto-info">
+            <span class="produto-cat">LIMPEZA AVANÇADA</span>
+            <h3>Tratamento de Pisos e Superfícies</h3>
+            <p>Soluções de alta tecnologia para desengraxe, polimento e restauração. Eficiência máxima sem agredir os
+              materiais.</p>
+            <a href="https://wa.me/5574999804976?text=Olá!%20Tenho%20interesse%20na%20linha%20Limpeza%20Avançada."
+              target="_blank" class="btn-card">Solicitar Cotação →</a>
+          </div>
+        </div>
+
+        <div class="produto-card reveal" data-category="BIO-PROTEÇÃO" data-title="Sanitização Profunda"
+          data-brand-catalog='[{"brand":"UAU (Ingleza)","products":["Desinfetantes antibacterianos e perfumados","Limpa Box (ação antiembaçante)"]},{"brand":"Blindex / Parcerias","products":["Pedras sanitárias","Tira limo"]}]'
+          data-image="images/LIMPEZA E BANHEIRO - 1.avif">
+          <div class="produto-img lazy-bg" data-bg="images/LIMPEZA E BANHEIRO - 1.avif"></div>
+          <div class="produto-info">
+            <span class="produto-cat">BIO-PROTEÇÃO</span>
+            <h3>Sanitização Profunda</h3>
+            <p>Agentes desinfetantes de grau hospitalar e ação anti-odores. Proteção invisível, frescor inconfundível.
+            </p>
+            <a href="https://wa.me/5574999804976?text=Olá!%20Tenho%20interesse%20na%20linha%20Bio-Proteção."
+              target="_blank" class="btn-card">Solicitar Cotação →</a>
+          </div>
+        </div>
+
+        <div class="produto-card reveal" data-category="TEXTÊIS & AROMAS" data-title="Tratamento de Fibras e Ambientes"
+          data-brand-catalog='[{"brand":"Omo / Downy","products":["Sabão líquido e em pó","Amaciantes concentrados"]},{"brand":"Ypê / Comfort","products":["Sabão em barra","Aromatizadores de roupas e ambientes"]}]'
+          data-image="images/photo-1584813470613-5b1c1cad3d69.avif">
+          <div class="produto-img lazy-bg" data-bg="images/photo-1584813470613-5b1c1cad3d69.avif"></div>
+          <div class="produto-info">
+            <span class="produto-cat">TEXTÊIS & AROMAS</span>
+            <h3>Tratamento de Fibras e Ambientes</h3>
+            <p>Alvejantes de precisão e perfumaria fina para tecidos. Preserve a integridade das tramas com fragrâncias
+              exclusivas.</p>
+            <a href="https://wa.me/5574999804976?text=Olá!%20Tenho%20interesse%20na%20linha%20Textêis%20e%20Aromas."
+              target="_blank" class="btn-card">Solicitar Cotação →</a>
+          </div>
+        </div>
+
+        <div class="produto-card reveal" data-category="FERRAMENTAS" data-title="Acessórios de Alta Durabilidade"
+          data-brand-catalog='[{"brand":"Limpa Mais","products":["Vassouras de diversos modelos","Rodinhos de pia"]},{"brand":"Gran Itália / Viena","products":["Esponjas multiuso","Panos mágicos","Sacos de lixo","Desentupidores"]}]'
+          data-image="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80">
+          <div class="produto-img lazy-bg"
+            data-bg="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400&q=80">
+          </div>
+          <div class="produto-info">
+            <span class="produto-cat">FERRAMENTAS</span>
+            <h3>Acessórios de Alta Durabilidade</h3>
+            <p>Fibras abrasivas, microfibras profissionais e suportes ergonômicos desenhados para otimizar o tempo e o
+              esforço físico.</p>
+            <a href="https://wa.me/5574999804976?text=Olá!%20Tenho%20interesse%20em%20Ferramentas." target="_blank"
+              class="btn-card">Solicitar Cotação →</a>
+          </div>
+        </div>
+
+        <div class="produto-card reveal cta-card">
+          <div class="cta-card-inner">
+            <div class="cta-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>
+            </div>
+            <h3>Demanda Corporativa Específica?</h3>
+            <p>Nossa equipe técnica elabora cotações personalizadas para o volume exato da sua operação.</p>
+            <a href="https://wa.me/5574999804976?text=Olá!%20Gostaria%20de%20solicitar%20um%20atendimento%20VIP."
+              target="_blank" class="btn btn-whatsapp">Solicitar Atendimento VIP</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="reveal" style="text-align: center; margin-top: 50px; position: relative; z-index: 10;">
+        <a href="produtos.html" class="btn btn-white-primary"
+          style="background: #ffffff; color: var(--primary); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);">Ver Catálogo
+          Completo</a>
+      </div>
+    </div>
+    <!-- Wave Produtos -> Diferenciais -->
+    <div class="waves-divider bottom">
+      <svg viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto" xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <path id="prod-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#prod-wave" x="48" y="0" fill="rgba(255,255,255,0.4)" />
+          <use xlink:href="#prod-wave" x="48" y="3" fill="rgba(255,255,255,0.2)" />
+          <use xlink:href="#prod-wave" x="48" y="5" fill="rgba(255,255,255,0.1)" />
+          <use xlink:href="#prod-wave" x="48" y="7" fill="rgba(255,255,255,1)" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">A Vantagem Limpa Mais</p>
+        <h2>Excelência Operacional como <span class="highlight">Padrão</span></h2>
+      </div>
+      <div class="dif-grid">
+        <div class="dif-card reveal">
+          <div class="dif-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 18H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h8" />
+              <path
+                d="M19 16h2a1 1 0 0 0 1-1v-4a1 1 0 0 0-.25-.66l-2.61-3A1 1 0 0 0 18.39 7H14v9a2 2 0 0 0 2 2M14 13h8M14 9h6" />
+              <circle cx="7.5" cy="18.5" r="2.5" />
+              <circle cx="17.5" cy="18.5" r="2.5" />
+            </svg>
+          </div>
+          <h3>Logística Expressa</h3>
+          <p>Roteirização inteligente em Uauá para garantir suprimentos sem interrupções.</p>
+        </div>
+        <div class="dif-card reveal">
+          <div class="dif-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z" />
+              <path d="M6 8h.01" />
+            </svg>
+          </div>
+          <h3>Custo-Benefício Otimizado</h3>
+          <p>Precificação estratégica estruturada para o máximo rendimento do seu investimento.</p>
+        </div>
+        <div class="dif-card reveal">
+          <div class="dif-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+              <path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5.5z" />
+              <path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z" />
+            </svg>
+          </div>
+          <h3>Curadoria de Elite</h3>
+          <p>Portfólio chancelado pelas indústrias líderes mundiais em performance de limpeza.</p>
+        </div>
+        <div class="dif-card reveal">
+          <div class="dif-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h3>Consultoria Direta</h3>
+          <p>Especialistas humanos à disposição para recomendar a solução química exata para cada desafio.</p>
+        </div>
+        <div class="dif-card reveal">
+          <div class="dif-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+              <path d="M16 3h5v5" />
+              <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+              <path d="M8 21H3v-5" />
+            </svg>
+          </div>
+          <h3>Gestão de Abastecimento</h3>
+          <p>Programas de reposição contínua. Controle de estoque passivo para você focar no que importa.</p>
+        </div>
+        <div class="dif-card reveal">
+          <div class="dif-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 7 4.41-3.67A2 2 0 0 1 7.73 3h8.54a2 2 0 0 1 1.32.33L22 7" />
+              <path d="M4 12V7" />
+              <path d="M12 12V7" />
+              <path d="M20 12V7" />
+              <path d="M19 21v-9H5v9" />
+              <path d="M10 12v3a2 2 0 1 0 4 0v-3" />
+              <path d="m15 21-2-4-2 4" />
+            </svg>
+          </div>
+          <h3>Showroom Premium</h3>
+          <p>Um espaço físico moderno desenhado para proporcionar a melhor experiência de aquisição.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Wave Diferenciais -> CTA Banner -->
+    <div class="waves-divider bottom">
+      <svg viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto" xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <linearGradient id="wave-grad-cta" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:var(--primary);stop-opacity:0.4" />
+            <stop offset="100%" style="stop-color:var(--primary);stop-opacity:1" />
+          </linearGradient>
+          <path id="dif-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#dif-wave" x="48" y="0" fill="rgba(43, 89, 255, 0.4)" />
+          <use xlink:href="#dif-wave" x="48" y="3" fill="rgba(43, 89, 255, 0.2)" />
+          <use xlink:href="#dif-wave" x="48" y="5" fill="rgba(43, 89, 255, 0.1)" />
+          <use xlink:href="#dif-wave" x="48" y="7" fill="rgba(43, 89, 255, 1)" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Chancela de Qualidade</p>
+        <h2>Reconhecimento de quem exige <span class="highlight">o melhor</span></h2>
+      </div>
+      <div class="depoimentos-grid">
+        <div class="depoimento-card reveal">
+          <div>
+            <div class="depoimento-stars">
+              ★ ★ ★ ★ ★
+            </div>
+            <p class="depoimento-text">"A transição para os produtos indicados pela Limpa Mais transformou a manutenção
+              da minha casa. As formulações rendem extraordinariamente bem e a logística é impecável."</p>
+          </div>
+          <div class="depoimento-header">
+            <div class="depoimento-avatar">MS</div>
+            <div class="depoimento-user-info">
+              <h4>Marina S.</h4>
+              <span>Gestora Residencial</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card reveal">
+          <div>
+            <div class="depoimento-stars">
+              ★ ★ ★ ★ ★
+            </div>
+            <p class="depoimento-text">"Abastecemos nossa operação gastronômica exclusivamente com a Limpa Mais. A
+              agilidade no fornecimento e a eficácia desengordurante das linhas profissionais são fundamentais para o
+              nosso padrão de qualidade."</p>
+          </div>
+          <div class="depoimento-header">
+            <div class="depoimento-avatar">JS</div>
+            <div class="depoimento-user-info">
+              <h4>João S.</h4>
+              <span>Gestor Gastronômico</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card reveal">
+          <div>
+            <div class="depoimento-stars">
+              ★ ★ ★ ★ ★
+            </div>
+            <p class="depoimento-text">"O rigor técnico da equipe ao sugerir agentes de sanitização elevou nosso
+              protocolo de biossegurança. Uma parceria comercial inestimável em Uauá."</p>
+          </div>
+          <div class="depoimento-header">
+            <div class="depoimento-avatar">AR</div>
+            <div class="depoimento-user-info">
+              <h4>Amanda R.</h4>
+              <span>Administradora Clínica</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner-inner">
+      <h2>Eleve o padrão de limpeza do seu ambiente.</h2>
+      <p>Conecte-se aos nossos especialistas e descubra soluções de alto rendimento para sua necessidade.</p>
+      <a href="https://wa.me/5574999804976?text=Olá!%20Quero%20fazer%20um%20pedido%20na%20Limpa%20Mais!" target="_blank"
+        class="btn btn-whatsapp btn-lg">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+          <path
+            d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.508 5.823L0 24l6.335-1.482A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.794 9.794 0 01-4.988-1.362l-.358-.212-3.758.879.937-3.658-.234-.376A9.78 9.78 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z" />
+        </svg>
+        Iniciar Consultoria
+      </a>
+    </div>
+    <!-- Wave CTA -> Localização -->
+    <div class="waves-divider bottom">
+      <svg viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto" xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <path id="cta-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#cta-wave" x="48" y="0" fill="rgba(244,247,255,0.4)" />
+          <use xlink:href="#cta-wave" x="48" y="3" fill="rgba(244,247,255,0.2)" />
+          <use xlink:href="#cta-wave" x="48" y="5" fill="rgba(244,247,255,0.1)" />
+          <use xlink:href="#cta-wave" x="48" y="7" fill="rgba(244,247,255,1)" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section class="localizacao" id="localizacao">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Presença Física</p>
+        <h2>Conheça nosso <span class="highlight">Showroom</span></h2>
+      </div>
+      <div class="loc-grid">
+        <div class="loc-info">
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <strong>Endereço</strong>
+              <p>Av. Pedro Ribeiro, centro - Uauá, Bahia</p>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <div>
+              <strong>Horário de Funcionamento</strong>
+              <p>Seg–Sex: 8h às 18h</p>
+              <p>Sábado: 9h às 13h</p>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p>(74) 9 9980-4976</p>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+            </div>
+            <div>
+              <strong>Instagram</strong>
+              <p>@limpamais.uaua</p>
+            </div>
+          </div>
+        </div>
+        <div class="loc-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30672.5!2d-39.5!3d-9.84!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x70f23b4f7a9c3df%3A0x1!2sUau%C3%A1%2C%20Bahia!5e0!3m2!1spt-BR!2sbr!4v1"
+            width="100%" height="350" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <!-- Animated Premium Background -->
+    <div class="footer-bg-premium">
+      <div class="footer-orb footer-orb-1"></div>
+      <div class="footer-orb footer-orb-2"></div>
+      <div class="footer-orb footer-orb-3"></div>
+      <div class="footer-particles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo-container" style="margin-bottom:12px; display:inline-flex;"
+            aria-label="Voltar ao início">
+            <svg class="logo-icon-svg" style="width:32px; height:32px;" viewBox="0 0 100 100"
+              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <mask id="footerLogoMask">
+                <rect width="100" height="100" rx="12" fill="white" />
+              </mask>
+              <g mask="url(#footerLogoMask)">
+                <g class="waves">
+                  <path class="wave-line" d="M10,-20 Q20,10 10,40 Q0,70 10,100 Q20,130 10,160" stroke="white"
+                    stroke-width="4" fill="none" opacity="0.9" />
+                  <path class="wave-line" d="M30,-20 Q40,10 30,40 Q20,70 30,100 Q40,130 30,160" stroke="white"
+                    stroke-width="4" fill="none" opacity="0.7" />
+                  <path class="wave-line" d="M50,-20 Q60,10 50,40 Q40,70 50,100 Q60,130 50,160" stroke="white"
+                    stroke-width="4" fill="none" opacity="0.5" />
+                  <path class="wave-line" d="M70,-20 Q80,10 70,40 Q60,70 70,100 Q80,130 70,160" stroke="white"
+                    stroke-width="4" fill="none" opacity="0.3" />
+                  <path class="wave-line" d="M90,-20 Q100,10 90,40 Q80,70 90,100 Q100,130 90,160" stroke="white"
+                    stroke-width="4" fill="none" opacity="0.2" />
+                </g>
+              </g>
+            </svg>
+            <div class="logo-text-group">
+              <span class="logo-text-main" style="font-size: 1.1rem;">Limpa Mais</span>
+              <span class="logo-text-slogan" style="font-size: 0.55rem;">Mais limpeza, mais barato</span>
+            </div>
+          </a>
+          <p>Autoridade em soluções de limpeza de alto padrão para clientes exigentes.</p>
+        </div>
+        <div class="footer-links">
+          <strong>Links</strong>
+          <a href="#sobre">Sobre</a>
+          <a href="#produtos">Produtos</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Limpa+Mais+Uauá+Bahia+Pedro+Ribeiro+1168"
+            target="_blank">Localização</a>
+        </div>
+        <div class="footer-links">
+          <strong>Contato</strong>
+          <a href="https://wa.me/5574999804976" target="_blank">WhatsApp</a>
+          <a href="https://instagram.com/limpamais.uaua" target="_blank">Instagram</a>
+          <a href="mailto:contato@limpamais.com.br">E-mail</a>
+          <a href="admin/login.php"
+            style="opacity: 0.8; font-size: 0.85em; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 8px; margin-top: 8px; display: block;">Painel</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Limpa Mais. Todos os direitos reservados.</p>
+        <p>Desenvolvido por <a href="https://chetelba.space" target="_blank">Chetelba</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5574999804976?text=Olá!%20Vim%20pelo%20site%20e%20quero%20um%20orçamento."
+    class="whatsapp-float" target="_blank" id="whatsappFloat" aria-label="Fale conosco no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+      <path
+        d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.508 5.823L0 24l6.335-1.482A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.794 9.794 0 01-4.988-1.362l-.358-.212-3.758.879.937-3.658-.234-.376A9.78 9.78 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z" />
+    </svg>
+    <span class="float-tooltip">Fale Conosco!</span>
+  </a>
+
+  <!-- MODAL PRODUTO -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <div class="modal-close" id="modalClose">&times;</div>
+      <div class="modal-img" id="modalImg"></div>
+      <div class="modal-info">
+        <span class="label" id="modalCat">Categoria</span>
+        <h2 id="modalTitle">Nome da Categoria</h2>
+        <div class="brand-slider-container" id="modalBrandSliderContainer">
+          <div class="brand-slider-track" id="modalBrandSlider">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+        <div class="product-details-container" id="modalProductDetails" style="display: none;">
+          <!-- Injected dynamically by JS -->
+        </div>
+        <a href="#" id="modalWaBtn" target="_blank" class="btn btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path
+              d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.508 5.823L0 24l6.335-1.482A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.794 9.794 0 01-4.988-1.362l-.358-.212-3.758.879.937-3.658-.234-.376A9.78 9.78 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z" />
+          </svg>
+          Pedir no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

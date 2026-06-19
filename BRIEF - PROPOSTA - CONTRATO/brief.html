@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefing: Criando sua Presença Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #8ecae6;
+            --bg-gradient: linear-gradient(135deg, #8ecae6 0%, #023047 100%);
+            --card-bg: #FFFFFF;
+            --primary-color: #1E293B;
+            --accent-color: #3B82F6;
+            --text-main: #334155;
+            --text-light: #64748B;
+            --border-color: #E2E8F0;
+            --success-color: #10B981;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-main);
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Topo / Logo */
+        .brand-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .brand-logo {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.05));
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* Formulário */
+        .briefing-form {
+            display: grid;
+            gap: 30px;
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .section-card h2 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-card h2 .num {
+            background: var(--accent-color);
+            color: white;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 0.9rem;
+            font-weight: 800;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+        }
+
+        .field {
+            width: 100%;
+            background: #FFFFFF;
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 14px 18px;
+            color: var(--text-main);
+            font-family: inherit;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .field:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+        }
+
+        textarea.field {
+            height: 120px;
+            resize: vertical;
+        }
+
+        /* Upload Style */
+        .file-upload {
+            border: 2px dashed var(--border-color);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            background: #FFFFFF;
+            cursor: pointer;
+            transition: border-color 0.3s ease;
+        }
+
+        .file-upload:hover {
+            border-color: var(--accent-color);
+        }
+
+        .file-upload input {
+            display: none;
+        }
+
+        /* Botão de Envio */
+        .btn-submit {
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            border-radius: 14px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .btn-submit:hover {
+            background: #2563EB;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+        }
+
+        /* Feedback */
+        #message {
+            margin-top: 20px;
+            text-align: center;
+            padding: 15px;
+            border-radius: 10px;
+            display: none;
+        }
+
+        .success {
+            background: #DCFCE7;
+            color: #166534;
+            display: block !important;
+        }
+
+        .error {
+            background: #FEE2E2;
+            color: #991B1B;
+            display: block !important;
+        }
+
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            color: #FFFFFF;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="brand-header">
+            <img src="../images/New-Logo-Minus.webp" alt="Chetelka WebDev" class="brand-logo">
+            <header>
+                <h1>Vamos planejar sua página?</h1>
+                <p>Preencha os campos abaixo para que possamos entender o que sua empresa precisa e como ela deve
+                    aparecer na internet.</p>
+            </header>
+        </div>
+
+        <form id="briefingForm" enctype="multipart/form-data">
+            <div class="briefing-form">
+
+                <!-- 00. Contato -->
+                <div class="section-card">
+                    <h2><span class="num">0</span> Informações de Contato</h2>
+                    <div class="input-group">
+                        <label>Seu Nome Completo:</label>
+                        <input type="text" name="nome" class="field" placeholder="Ex: João Silva" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Seu Contato (WhatsApp ou E-mail):</label>
+                        <input type="text" name="contato" class="field"
+                            placeholder="Ex: (11) 99999-9999 ou joao@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Seu Cargo na Empresa:</label>
+                        <input type="text" name="cargo" class="field"
+                            placeholder="Ex: Diretor, Gerente de Marketing, Proprietário...">
+                    </div>
+                </div>
+
+                <!-- 01. Quem é você? -->
+                <div class="section-card">
+                    <h2><span class="num">1</span> Sobre a sua Empresa</h2>
+                    <div class="input-group">
+                        <label>Como é o nome do seu negócio?</label>
+                        <input type="text" name="identidade" class="field" placeholder="Ex: Restaurante do João"
+                            required>
+                    </div>
+                    <div class="input-group">
+                        <label>O que sua empresa faz e qual problema ela resolve?</label>
+                        <textarea name="historia" class="field"
+                            placeholder="Conte um pouco sobre o que você vende ou qual serviço presta..."></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label>Quais são as coisas mais importantes para vocês? (Valores)</label>
+                        <input type="text" name="valores" class="field"
+                            placeholder="Ex: Rapidez, Honestidade, Qualidade...">
+                    </div>
+                </div>
+
+                <!-- 02. Sua Marca -->
+                <div class="section-card">
+                    <h2><span class="num">2</span> Identidade Visual</h2>
+                    <div class="input-group">
+                        <label>Você já tem uma Logotipo? Envie para nós:</label>
+                        <label class="file-upload">
+                            <span id="fileNameDisplay">Clique aqui para selecionar o arquivo da sua logo</span>
+                            <input type="file" name="logo_cliente" id="logoInput" accept="image/*">
+                        </label>
+                    </div>
+                    <div class="input-group">
+                        <label>Quais elementos você quer que faça parte do projeto?</label>
+                        <input type="text" name="elementos" class="field"
+                            placeholder="Ex: Referências ao mar, tecnologia, símbolos...">
+                    </div>
+                </div>
+
+                <!-- 03. Jeito de Falar -->
+                <div class="section-card">
+                    <h2><span class="num">3</span> Comunicação</h2>
+                    <div class="input-group">
+                        <label>Como sua marca deve conversar com os clientes?</label>
+                        <input type="text" name="tom_voz" class="field"
+                            placeholder="Ex: Amigável, Sério, Descontraído, Profissional...">
+                    </div>
+                    <div class="input-group">
+                        <label>O que faz você ser diferente da sua concorrência?</label>
+                        <textarea name="diferencial" class="field"
+                            placeholder="Por que o cliente deve escolher você e não o outro?"></textarea>
+                    </div>
+                </div>
+
+                <!-- 04. Objetivo -->
+                <div class="section-card">
+                    <h2><span class="num">4</span> O que queremos com o site?</h2>
+                    <div class="input-group">
+                        <label>Qual o principal objetivo dessa página?</label>
+                        <input type="text" name="cta" class="field"
+                            placeholder="Ex: Receber mensagens no WhatsApp, Vender um produto...">
+                    </div>
+                    <div class="input-group">
+                        <label>Tem algum site que você gosta e serve de inspiração?</label>
+                        <input type="text" name="referencias" class="field" placeholder="Cole os links aqui...">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Formulário</button>
+            </div>
+            <div id="message"></div>
+        </form>
+
+        <footer>
+            <p>&copy; 2026 Chetelba WebDev - Criando Presença Digital com Estratégia.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Mostrar nome do arquivo selecionado
+        document.getElementById('logoInput').addEventListener('change', function (e) {
+            const fileName = e.target.files[0] ? e.target.files[0].name : "Clique aqui para selecionar o arquivo da sua logo";
+            document.getElementById('fileNameDisplay').textContent = fileName;
+        });
+
+        // Enviar formulário
+        document.getElementById('briefingForm').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('.btn-submit');
+            const messageDiv = document.getElementById('message');
+
+            btn.disabled = true;
+            btn.textContent = 'Enviando...';
+            messageDiv.className = '';
+            messageDiv.textContent = '';
+
+            const formData = new FormData(this);
+
+            try {
+                const response = await fetch('save_response.php', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+
+                if (result.status === 'success') {
+                    messageDiv.textContent = result.message;
+                    messageDiv.className = 'success';
+                    this.reset();
+                    document.getElementById('fileNameDisplay').textContent = "Clique aqui para selecionar o arquivo da sua logo";
+                } else {
+                    messageDiv.textContent = result.message;
+                    messageDiv.className = 'error';
+                }
+            } catch (error) {
+                messageDiv.textContent = 'Erro ao conectar com o servidor.';
+                messageDiv.className = 'error';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Enviar Formulário';
+            }
+        });
+    </script>
+</body>
+
+</html>

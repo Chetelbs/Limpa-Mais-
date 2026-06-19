@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos — Limpa Mais Uauá-BA</title>
+  <meta name="description"
+    content="Confira o catálogo completo de produtos de limpeza da Limpa Mais em Uauá-BA. Desinfetantes, sabões, ferramentas e acessórios de alta performance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Estilos específicos da página de produtos */
+    .produtos-hero {
+      padding: 140px 0 60px;
+      background: linear-gradient(135deg, #040c1e 0%, #071528 100%);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .produtos-hero::before {
+      content: "";
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, var(--primary) 0%, transparent 70%);
+      top: -150px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0.25;
+      filter: blur(80px);
+    }
+
+    .search-filter-section {
+      margin-top: -30px;
+      position: relative;
+      z-index: 20;
+    }
+
+    .search-container {
+      max-width: 600px;
+      margin: 0 auto 24px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 8px;
+      border-radius: 50px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      display: flex;
+      align-items: center;
+    }
+
+    .search-container input {
+      flex: 1;
+      border: none;
+      background: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      outline: none;
+      font-family: 'Inter', sans-serif;
+      color: var(--text-main);
+    }
+
+    .search-container .search-icon {
+      margin-right: 16px;
+      color: var(--primary);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .pills-container {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+      padding: 0 16px;
+    }
+
+    .filter-pill {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: var(--shadow);
+    }
+
+    .filter-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 6px 20px rgba(43, 89, 255, 0.25);
+    }
+
+    .produtos-grid-layout {
+      padding: 0 0 100px;
+    }
+
+    .no-results {
+      text-align: center;
+      padding: 80px 20px;
+      color: var(--text-muted);
+      display: none;
+    }
+
+    .no-results svg {
+      color: var(--text-light);
+      margin-bottom: 16px;
+    }
+
+    .no-results h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    /* Ajuste de scroll padding para Lenis */
+    html {
+      scroll-padding-top: 80px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- WATER CAUSTICS EFFECT -->
+  <div class="caustics-container">
+    <div class="caustic-layer"></div>
+    <div class="caustic-layer"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo-container" aria-label="Voltar ao início">
+        <svg class="logo-icon-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <mask id="logoMask">
+            <rect width="100" height="100" rx="12" fill="white" />
+          </mask>
+          <g mask="url(#logoMask)">
+            <g class="waves">
+              <path class="wave-line" d="M10,-20 Q20,10 10,40 Q0,70 10,100" stroke="white" stroke-width="4" fill="none"
+                opacity="0.9" />
+              <path class="wave-line" d="M30,-20 Q40,10 30,40 Q20,70 30,100" stroke="white" stroke-width="4" fill="none"
+                opacity="0.7" />
+              <path class="wave-line" d="M50,-20 Q60,10 50,40 Q40,70 50,100" stroke="white" stroke-width="4" fill="none"
+                opacity="0.5" />
+            </g>
+          </g>
+        </svg>
+        <div class="logo-text-group">
+          <span class="logo-text-main">Limpa Mais</span>
+          <span class="logo-text-slogan">Mais limpeza, mais barato</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#sobre">Sobre</a></li>
+        <li><a href="#" class="active">Produtos</a></li>
+        <li><a href="index.html#diferenciais">Diferenciais</a></li>
+        <li><a href="index.html#depoimentos">Depoimentos</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=Limpa+Mais+Uauá+Bahia+Pedro+Ribeiro+1168"
+            target="_blank">Localização</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="produtos-hero">
+    <div class="container">
+      <p class="label">Catálogo Completo</p>
+      <h1 class="hero-title" style="margin-bottom: 10px; font-size: clamp(2.2rem, 4.5vw, 3.2rem);">
+        Nossas Soluções de <span class="hero-gradient-text">Limpeza</span>
+      </h1>
+      <p class="hero-description" style="margin: 0 auto; max-width: 580px;">
+        Navegue pelo nosso portfólio completo. Adicione itens e consulte-nos pelo WhatsApp para agendar sua entrega.
+      </p>
+    </div>
+  </section>
+
+  <!-- SEARCH & FILTER SECTION -->
+  <section class="search-filter-section">
+    <div class="container">
+      <div class="search-container">
+        <input type="text" id="catalogoSearch" placeholder="Qual produto você procura?" oninput="applyFilters()">
+        <div class="search-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="pills-container" id="pillsContainer">
+        <button class="filter-pill active" onclick="filterCategory('todos', this)">Todos</button>
+        <!-- Categories injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID LAYOUT -->
+  <section class="produtos-grid-layout">
+    <div class="container-full">
+      <div class="produtos-grid" id="produtosGrid">
+        <!-- Products injected via JS -->
+      </div>
+
+      <!-- No Results Feedback -->
+      <div class="no-results" id="noResults">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="8" y1="12" x2="16" y2="12" />
+        </svg>
+        <h3>Nenhum produto encontrado</h3>
+        <p>Tente buscar por um termo diferente ou mude de categoria.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" style="position: relative; z-index: 10;">
+    <div class="footer-bg-premium">
+      <div class="footer-orb footer-orb-1" style="opacity: 0.15;"></div>
+    </div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo-container" style="margin-bottom:12px; display:inline-flex;">
+            <svg class="logo-icon-svg" style="width:32px; height:32px;" viewBox="0 0 100 100">
+              <mask id="footerLogoMask">
+                <rect width="100" height="100" rx="12" fill="white" />
+              </mask>
+              <g mask="url(#footerLogoMask)">
+                <g class="waves">
+                  <path class="wave-line" d="M10,-20 Q20,10 10,40 Q0,70 10,100" stroke="white" stroke-width="4"
+                    fill="none" opacity="0.9" />
+                </g>
+              </g>
+            </svg>
+            <div class="logo-text-group">
+              <span class="logo-text-main" style="font-size: 1.1rem;">Limpa Mais</span>
+              <span class="logo-text-slogan" style="font-size: 0.55rem;">Mais limpeza, mais barato</span>
+            </div>
+          </a>
+          <p>Autoridade em soluções de limpeza de alto padrão em Uauá-BA. Desenhado para clientes exigentes.</p>
+        </div>
+        <div class="footer-links">
+          <strong>Links</strong>
+          <a href="index.html#sobre">Sobre</a>
+          <a href="#">Produtos</a>
+          <a href="index.html#diferenciais">Diferenciais</a>
+          <a href="index.html#depoimentos">Depoimentos</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Limpa+Mais+Uauá+Bahia+Pedro+Ribeiro+1168"
+            target="_blank">Localização</a>
+        </div>
+        <div class="footer-links">
+          <strong>Contato</strong>
+          <a href="https://wa.me/5574999804976" target="_blank">WhatsApp</a>
+          <a href="https://instagram.com/limpamais.uaua" target="_blank">Instagram</a>
+          <a href="admin/login.php">Painel</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Limpa Mais. Todos os direitos reservados.</p>
+        <p>Desenvolvido por <a href="https://chetelba.space" target="_blank">Chetelba</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5574999804976?text=Olá!%20Vim%20pelo%20site%20e%20quero%20um%20orçamento."
+    class="whatsapp-float" target="_blank" id="whatsappFloat" aria-label="Fale conosco no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+      <path
+        d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.508 5.823L0 24l6.335-1.482A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.794 9.794 0 01-4.988-1.362l-.358-.212-3.758.879.937-3.658-.234-.376A9.78 9.78 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z" />
+    </svg>
+    <span class="float-tooltip">Fale Conosco!</span>
+  </a>
+
+  <!-- MODAL PRODUTO -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <div class="modal-close" id="modalClose">&times;</div>
+      <div class="modal-img" id="modalImg"></div>
+      <div class="modal-info">
+        <span class="label" id="modalCat">Categoria</span>
+        <h2 id="modalTitle">Nome da Categoria</h2>
+        <div class="product-details-container" id="modalProductDetails">
+          <!-- Description and stock details inserted dynamically -->
+        </div>
+        <a href="#" id="modalWaBtn" target="_blank" class="btn btn-whatsapp"
+          style="width: 100%; justify-content: center; margin-top: 15px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+          </svg>
+          Pedir no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <script>
+    // Detectar dispositivo móvel (largura ou toque)
+    const isMobile = window.innerWidth <= 768 || ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+    let lenis;
+
+    if (!isMobile) {
+      lenis = new Lenis({
+        duration: 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        smoothWheel: true,
+        smoothTouch: false
+      });
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+    }
+
+    // ── DOM References ──
+    const grid = document.getElementById('produtosGrid');
+    const pillsContainer = document.getElementById('pillsContainer');
+    const noResults = document.getElementById('noResults');
+    const searchInput = document.getElementById('catalogoSearch');
+
+    const productModal = document.getElementById('productModal');
+    const modalClose = document.getElementById('modalClose');
+    const modalImg = document.getElementById('modalImg');
+    const modalCat = document.getElementById('modalCat');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalProductDetails = document.getElementById('modalProductDetails');
+    const modalWaBtn = document.getElementById('modalWaBtn');
+
+    let allProducts = [];
+    let activeCategory = 'todos';
+
+    // ── Load Products from API ──
+    document.addEventListener('DOMContentLoaded', async () => {
+      try {
+        const res = await fetch('api/products.php');
+        if (res.ok) {
+          allProducts = await res.json();
+          renderPills();
+          renderProducts(allProducts);
+        } else {
+          showErrorFeedback();
+        }
+      } catch (e) {
+        console.error('Erro ao buscar produtos da API:', e);
+        showErrorFeedback();
+      }
+    });
+
+    function showErrorFeedback() {
+      grid.innerHTML = `<div style="text-align:center;padding:40px;color:var(--text-muted);grid-column:1/-1;">Erro ao carregar os produtos do catálogo.</div>`;
+    }
+
+    // ── Render Category Filter Pills ──
+    function renderPills() {
+      const categories = [...new Set(allProducts.map(p => p.category))];
+      categories.forEach(cat => {
+        if (cat) {
+          const pill = document.createElement('button');
+          pill.className = 'filter-pill';
+          pill.textContent = cat;
+          pill.onclick = () => filterCategory(cat, pill);
+          pillsContainer.appendChild(pill);
+        }
+      });
+    }
+
+    // ── Filter by Pill Click ──
+    function filterCategory(category, pillElement) {
+      activeCategory = category;
+
+      // Update active state in UI
+      document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+      pillElement.classList.add('active');
+
+      applyFilters();
+    }
+
+    // ── Apply Combined Filters (Search + Pill Category) ──
+    function applyFilters() {
+      const query = searchInput.value.toLowerCase().trim();
+      const filtered = allProducts.filter(p => {
+        const matchesCategory = (activeCategory === 'todos' || p.category === activeCategory);
+        const matchesSearch = p.name.toLowerCase().includes(query) || (p.description && p.description.toLowerCase().includes(query));
+        return matchesCategory && matchesSearch;
+      });
+
+      renderProducts(filtered);
+    }
+
+    // ── Render Products inside Grid ──
+    function renderProducts(products) {
+      grid.innerHTML = '';
+
+      if (products.length === 0) {
+        noResults.style.display = 'block';
+        return;
+      }
+      noResults.style.display = 'none';
+
+      const defaultImg = 'https://images.unsplash.com/photo-1584813470613-5b1c1cad3d69.avif';
+
+      products.forEach((p, idx) => {
+        const img = p.image_url ? p.image_url : defaultImg;
+        const desc = p.description
+          ? p.description.substring(0, 90) + (p.description.length > 90 ? '…' : '')
+          : 'Linha profissional de altíssima eficiência e rendimento.';
+
+        const price = parseFloat(p.price || 0).toFixed(2).replace('.', ',');
+        const isOutOfStock = parseInt(p.stock) === 0;
+        const stockStatus = isOutOfStock
+          ? '<span style="color:#ef4444;font-size:0.8em;font-weight:600;">❌ Esgotado</span>'
+          : '<span style="color:#10b981;font-size:0.8em;font-weight:600;">✅ Em estoque</span>';
+
+        const card = document.createElement('div');
+        card.className = 'produto-card reveal';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+          <div class="produto-img lazy-bg" data-bg="${img}"></div>
+          <div class="produto-info">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <span class="produto-cat">${p.category}</span>
+              ${stockStatus}
+            </div>
+            <h3>${p.name}</h3>
+            <p>${desc}</p>
+            <p style="font-weight:800;color:var(--primary);margin-top:14px;font-size:1.15em;">
+              R$ ${price}
+            </p>
+            <button class="btn-card" style="margin-top:14px;border:none;background:none;cursor:pointer;">Ver detalhes →</button>
+          </div>
+        `;
+
+        card.addEventListener('click', () => openModal(p));
+        grid.appendChild(card);
+      });
+
+      // Trigger reveal animation using IntersectionObserver
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry, i) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => entry.target.classList.add('visible'), i * 60);
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      grid.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+      // Observer para lazy loading das imagens de fundo
+      const lazyBgObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            const bg = el.getAttribute('data-bg');
+            if (bg) {
+              el.style.backgroundImage = `url('${bg}')`;
+            }
+            lazyBgObserver.unobserve(el);
+          }
+        });
+      }, { rootMargin: '100px' });
+
+      grid.querySelectorAll('.lazy-bg').forEach(el => lazyBgObserver.observe(el));
+    }
+
+    // ── Open Modal with details ──
+    function openModal(p) {
+      const defaultImg = 'https://images.unsplash.com/photo-1584813470613-5b1c1cad3d69.avif';
+      modalImg.style.backgroundImage = `url('${p.image_url ? p.image_url : defaultImg}')`;
+      modalCat.textContent = p.category;
+      modalTitle.textContent = p.name;
+
+      const price = parseFloat(p.price || 0).toFixed(2).replace('.', ',');
+      const inStock = parseInt(p.stock || 0) > 0;
+      const stockClass = inStock ? 'in-stock' : 'out-of-stock';
+      const stockTxt = inStock ? 'Em estoque' : 'Sem estoque';
+
+      modalProductDetails.innerHTML = `
+        <div class="modal-meta-row">
+          <div class="modal-meta-card">
+            <span class="modal-meta-label">Preço Unitário</span>
+            <span class="modal-meta-value">R$ ${price}</span>
+          </div>
+          <div class="modal-meta-card">
+            <span class="modal-meta-label">Disponibilidade</span>
+            <div class="stock-badge ${stockClass}">
+              <span class="stock-dot"></span>
+              <span>${stockTxt}</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-description-block">
+          <span class="modal-description-title">Sobre o Produto</span>
+          <p class="modal-description-text">${p.description || 'Fórmula profissional de altíssima eficiência e rendimento.'}</p>
+        </div>
+      `;
+
+      const waMsg = encodeURIComponent(`Olá! Tenho interesse no produto: ${p.name}`);
+      modalWaBtn.href = `https://wa.me/5574999804976?text=${waMsg}`;
+
+      productModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // ── Close Modal ──
+    function closeModal() {
+      productModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    modalClose.addEventListener('click', closeModal);
+    window.addEventListener('click', (e) => {
+      if (e.target === productModal) closeModal();
+    });
+
+    // ── WhatsApp floating hide on footer ──
+    const whatsappFloat = document.getElementById('whatsappFloat');
+    const footer = document.querySelector('.footer');
+    if (footer && whatsappFloat) {
+      const footerObserver = new IntersectionObserver(([entry]) => {
+        whatsappFloat.style.opacity = entry.isIntersecting ? '0' : '1';
+        whatsappFloat.style.pointerEvents = entry.isIntersecting ? 'none' : 'auto';
+      }, { threshold: 0.1 });
+      footerObserver.observe(footer);
+    }
+
+    // ── Hamburger menu ──
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    if (hamburger && navLinks) {
+      hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+        const spans = hamburger.querySelectorAll('span');
+        spans[0].style.transform = navLinks.classList.contains('open') ? 'rotate(45deg) translate(5px,5px)' : '';
+        spans[1].style.opacity   = navLinks.classList.contains('open') ? '0' : '1';
+        spans[2].style.transform = navLinks.classList.contains('open') ? 'rotate(-45deg) translate(5px,-5px)' : '';
+      });
+
+      // Fechar menu ao clicar num link
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          hamburger.querySelectorAll('span').forEach(s => { s.style.transform = ''; s.style.opacity = '1'; });
+        });
+      });
+    }
+  </script>
+</body>
+
+</html>
